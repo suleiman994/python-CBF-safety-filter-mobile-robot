@@ -1,5 +1,11 @@
 # Python CBF Safety Filter for Mobile Robot
 
+<p align="center">
+  <img src="results/cbf_mobile_robot_animation.gif" width="650">
+</p>
+
+
+
 This project demonstrates a Control Barrier Function (CBF) safety filter for a simple 2D mobile robot using Python.
 
 The goal is to show how CBF can modify a nominal controller to keep the robot safe around obstacles.
